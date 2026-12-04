@@ -1,0 +1,13 @@
+
+ultralytics
+opencv-python
+numpy
+pandas
+matplotlib
+Pillow
+PyYAML
+tqdm
+fastapi
+uvicorn
+python-multipart
+streamlit

@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+
+# Datasets
+dataset/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Training outputs
+runs/
+wandb/
+
+# Generated files
+output/

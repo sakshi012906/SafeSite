@@ -1,0 +1,2 @@
+timestamp,worker_id,helmet,safety_vest,gloves,glasses,compliance_status
+2026-12-05 01:34:13,1,Detected,Detected,Review,Detected,Needs Human Review
