@@ -10,4 +10,7 @@ tqdm
 fastapi
 uvicorn
 python-multipart
+pydantic
 streamlit
+pytest
+httpx
