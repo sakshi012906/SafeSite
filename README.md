@@ -252,6 +252,13 @@ streamlit run dashboard/app.py
 
 Opens the SafeSite interactive monitoring dashboard.
 
+### 10. Launch the FastAPI Video Processing Backend
+```
+uvicorn main:app --reload
+```
+
+Starts the REST API (`POST /analyze-video`, `GET /events/{job_id}`, `GET /health`) with Swagger UI at `http://127.0.0.1:8000/docs`. See [docs/BACKEND.md](docs/BACKEND.md) for full backend architecture, configuration, and testing details.
+
 
 
 **Note:** Input paths, output paths, model-weight selection, and command-line arguments depend on each script's implementation. Refer to the corresponding source files before changing execution parameters.
